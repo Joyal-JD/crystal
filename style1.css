@@ -1,0 +1,11 @@
+img{
+  padding-left:5%;
+  padding-top: 10px;
+  display: flex;
+}
+.para1{
+  padding-left: 25%;
+  padding-top: 10px;
+  display: inline-block;
+  text-align: center;
+}

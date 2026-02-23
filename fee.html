@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Gym Fee Plans</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style1.css">
+    <style>
+        body{font-family: Arial,Helvetica,sans-serif;line-height:1.5;padding:24px;color:#222}
+        header{display:flex;align-items:center;justify-content:space-between}
+        h1{color:#c0392b;margin:0}
+        .plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:18px}
+        .card{border:1px solid #e0e0e0;border-radius:8px;padding:16px;background:#fff}
+        .card h3{margin-top:0}
+        .price{font-size:24px;color:#1a73e8;font-weight:700}
+        table{width:100%;border-collapse:collapse}
+        table td,table th{padding:8px;border:1px solid #ddd;text-align:left}
+        .cta{display:inline-block;padding:8px 12px;background:#1a73e8;color:#fff;border-radius:6px;text-decoration:none}
+        .muted{color:#666;font-size:0.95rem}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Gym Fee Structure & Plans</h1>
+        <nav class="muted">Contact: +91 98765 43210 • Open: 6am - 10pm</nav>
+    </header>
+
+    <p class="muted">Choose the right plan for personal use, commercial facilities, or tailored diet and workout programs.</p>
+
+    <section>
+        <h2>Personal Membership Plans</h2>
+        <div class="plans">
+            <div class="card">
+                <h3>Basic</h3>
+                <p class="muted">Access to gym equipment & locker</p>
+                <p class="price">₹799 / month</p>
+                <ul>
+                    <li>Unlimited gym access</li>
+                    <li>Free group classes (limited)</li>
+                    <li>1 locker</li>
+                </ul>
+                <a class="cta" href="#">Join Basic</a>
+            </div>
+            <div class="card">
+                <h3>Standard</h3>
+                <p class="muted">Popular — includes 4 PT sessions</p>
+                <p class="price">₹1,499 / month</p>
+                <ul>
+                    <li>All Basic features</li>
+                    <li>4 personal trainer sessions / month</li>
+                    <li>Nutrition check-in</li>
+                </ul>
+                <a class="cta" href="#">Join Standard</a>
+            </div>
+            <div class="card">
+                <h3>Premium</h3>
+                <p class="muted">Best value — unlimited PT & classes</p>
+                <p class="price">₹3,999 / 3 months</p>
+                <ul>
+                    <li>Weekly personal training</li>
+                    <li>Custom diet plan</li>
+                    <li>Priority booking for classes</li>
+                </ul>
+                <a class="cta" href="#">Join Premium</a>
+            </div>
+        </div>
+    </section>
+
+    <section style="margin-top:26px">
+        <h2>Commercial / Corporate Plans</h2>
+        <p class="muted">Plans for businesses, hostels, or studios wanting commercial access or bulk memberships.</p>
+        <table>
+            <thead>
+                <tr><th>Plan</th><th>Price</th><th>Includes</th></tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Small Business</td>
+                    <td>₹5,999 / month (up to 10 members)</td>
+                    <td>Shared PT hours, priority scheduling, corporate billing</td>
+                </tr>
+                <tr>
+                    <td>Corporate</td>
+                    <td>Custom pricing (volume discounts)</td>
+                    <td>On-site classes, dedicated trainer, wellness reports</td>
+                </tr>
+                <tr>
+                    <td>Studio / Partner</td>
+                    <td>Contact for quote</td>
+                    <td>Franchise/partner rates, equipment support</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section style="margin-top:26px">
+        <h2>Diet Plans</h2>
+        <div class="plans">
+            <div class="card">
+                <h3>Weight Loss</h3>
+                <p class="muted">Calorie deficit meal plan + check-ins</p>
+                <p class="price">₹1,500 / month</p>
+                <a class="cta" href="#">Select</a>
+            </div>
+            <div class="card">
+                <h3>Muscle Gain</h3>
+                <p class="muted">Protein-focused plan + supplementation guidance</p>
+                <p class="price">₹2,000 / month</p>
+                <a class="cta" href="#">Select</a>
+            </div>
+            <div class="card">
+                <h3>Maintenance & Custom</h3>
+                <p class="muted">Tailored plan with weekly follow-ups</p>
+                <p class="price">₹2,999 / month</p>
+                <a class="cta" href="#">Select</a>
+            </div>
+        </div>
+    </section>
+
+    <section style="margin-top:26px">
+        <h2>Workout Programs</h2>
+        <table>
+            <thead>
+                <tr><th>Program</th><th>Duration</th><th>Price</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>One-on-One Trainer</td><td>Per session</td><td>₹600 / session</td></tr>
+                <tr><td>Group Classes</td><td>Monthly unlimited</td><td>₹999 / month</td></tr>
+                <tr><td>Online Coaching</td><td>Monthly</td><td>₹799 / month</td></tr>
+                <tr><td>Hybrid Program (Online + PT)</td><td>Monthly</td><td>₹2,499 / month</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section style="margin-top:26px">
+        <h2>Extras & Policies</h2>
+        <ul>
+            <li>Registration fee: ₹299 (one-time)</li>
+            <li>Discounts: 10% off for students, 15% for annual prepay</li>
+            <li>Freeze membership: Available for medical reasons (up to 2 months)</li>
+            <li>Cancellation: 30 days notice for refunds</li>
+        </ul>
+    </section>
+
+    <footer style="margin-top:28px;color:#444">
+        <strong>Ready to start?</strong> Call us or visit the gym to sign up. <span class="muted">Address: 123 Fitness St, City</span>
+    </footer>
+</body>
+</html>
